@@ -4,13 +4,15 @@
 
 ## Manifest
 
+# Assets
+
+# Background.js
+
+# ContentScript.js
+
 # PopUp
 ## CSS
 
 ## HTML
 
 ## JavaScript
-
-# Background.js
-
-# ContentScript.js
